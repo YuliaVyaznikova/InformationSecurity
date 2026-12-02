@@ -1,0 +1,20 @@
+По определению открытых ключей:
+Y_A = a^X_A mod p
+Y_B = a^X_B mod p
+
+Абонент A вычисляет:
+Z_A = Y_B^X_A mod p = (a^X_B)^X_A mod p = a^(X_B * X_A) mod p
+
+Абонент B вычисляет:
+Z_B = Y_A^X_B mod p = (a^X_A)^X_B mod p = a^(X_A * X_B) mod p
+
+Так как X_A * X_B = X_B * X_A, получаем:
+Z_A = a^(X_A * X_B) mod p = Z_B
+
+Проверка для p = 23, a = 5, X_A = 7, X_B = 13:
+Y_A = 5^7 mod 23 = 17
+Y_B = 5^13 mod 23 = 21
+Z_A = 21^7 mod 23 = 10
+Z_B = 17^13 mod 23 = 10
+5^(7 * 13) mod 23 = 10
+Следовательно, Z_A = Z_B = 10.

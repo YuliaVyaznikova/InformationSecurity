@@ -1,0 +1,4 @@
+n=14, primes=[2, 7], by definition=6, by formula=6
+n=20, primes=[2, 5], by definition=8, by formula=8
+n=30, primes=[2, 3, 5], by definition=8, by formula=8
+n=108, primes=[2, 3], by definition=36, by formula=36
