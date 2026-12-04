@@ -1,0 +1,8 @@
+﻿PRIMARY_FINGERPRINT A 6E52F354CA6FAB6CA2EBD72458D1CFF2CF9412A3
+pub   ed25519 2026-12-04 [SC] [expires: 2027-12-04]
+      6E52F354CA6FAB6CA2EBD72458D1CFF2CF9412A3
+uid           [ultimate] NSU Lab 5 A <lab5-a@example.invalid>
+sig!3        58D1CFF2CF9412A3 2026-12-04  [self-signature]
+sub   cv25519 2026-12-04 [E] [expires: 2027-12-04]
+sig!         58D1CFF2CF9412A3 2026-12-04  [self-signature]
+

@@ -1,0 +1,10 @@
+﻿pub   ed25519 2026-12-04 [SC] [expires: 2027-12-04]
+      E7ABB435EB058BAA2F38077AC9E6381ECE8DB63F
+uid           [  full  ] NSU Lab 5 C <lab5-c@example.invalid>
+sig!3        C9E6381ECE8DB63F 2026-12-04  [self-signature]
+sig!         58D1CFF2CF9412A3 2026-12-04  NSU Lab 5 A <lab5-a@example.invalid>
+sig!  L      80ECA3E0207DC40B 2026-12-04  NSU Lab 5 B <lab5-b@example.invalid>
+sub   cv25519 2026-12-04 [E] [expires: 2027-12-04]
+sig!         C9E6381ECE8DB63F 2026-12-04  [self-signature]
+
+LOCAL_CERTIFICATION_FOUND_IN_KEYRING_AND_ABSENT_FROM_EXPORT

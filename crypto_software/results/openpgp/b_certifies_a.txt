@@ -1,0 +1,15 @@
+﻿pub   ed25519 2026-12-04 [SC] [expires: 2027-12-04]
+      6E52F354CA6FAB6CA2EBD72458D1CFF2CF9412A3
+uid           [  full  ] NSU Lab 5 A <lab5-a@example.invalid>
+sig!3        58D1CFF2CF9412A3 2026-12-04  [self-signature]
+sig!         80ECA3E0207DC40B 2026-12-04  NSU Lab 5 B <lab5-b@example.invalid>
+sub   cv25519 2026-12-04 [E] [expires: 2027-12-04]
+sig!         58D1CFF2CF9412A3 2026-12-04  [self-signature]
+
+A is now valid by direct certification
+tru::1:1796379856:1827915378:3:1:5
+pub:f:255:22:58D1CFF2CF9412A3:1796379378:1827915378::-:::scESC:::::ed25519:::0:
+fpr:::::::::6E52F354CA6FAB6CA2EBD72458D1CFF2CF9412A3:
+uid:f::::1796379378::A178D68127DD5C8F68415061A06DD95056348E90::NSU Lab 5 A <lab5-a@example.invalid>::::::::::0:
+sub:f:255:18:9F32CBD02F815F89:1796379381:1827915381:::::e:::::cv25519::
+fpr:::::::::017A4440C4626A292E917AB79F32CBD02F815F89:

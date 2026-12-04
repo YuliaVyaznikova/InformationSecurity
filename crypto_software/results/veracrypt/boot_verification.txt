@@ -1,0 +1,20 @@
+debian-veracrypt
+findmnt -no SOURCE,FSTYPE /
+/dev/mapper/vc_root ext4
+
+lsblk -o NAME,TYPE,FSTYPE,MOUNTPOINTS
+sda          disk
+sda1         part  ext4   /boot
+sda2         part
+vc_root      crypt ext4   /
+
+sudo cryptsetup status vc_root
+/dev/mapper/vc_root is active and is in use.
+type: TCRYPT
+cipher: aes-xts-plain64
+keysize: 512 bits
+device: /dev/sda2
+sector size: 512
+offset: 256 sectors
+size: 23592448 sectors
+mode: read/write

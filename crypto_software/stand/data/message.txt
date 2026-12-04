@@ -1,0 +1,1 @@
+NSU Lab 5. Sample message for encryption and signature.
